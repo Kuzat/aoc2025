@@ -10,13 +10,12 @@ pub fn solve() {
     let (range_str, ingredients_str) = input.split_once("\n\n").unwrap();
 
     let fresh_range = FreshIngredients::new(range_str);
-    dbg!(&fresh_range);
 
     let mut fresh_ingredients = 0;
     for ingredient_str in ingredients_str.trim().lines() {
         let ingredient: usize = ingredient_str.parse().unwrap();
         if fresh_range.is_fresh(ingredient) {
-            println!("Ingredient {} is fresh", ingredient);
+            //println!("Ingredient {} is fresh", ingredient);
             fresh_ingredients += 1;
         }
     }
